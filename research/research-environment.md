@@ -8,8 +8,8 @@ Recommendations should avoid unnecessary duplication and should integrate natura
 
 ---
 
-Version: v1.1
-Last Updated: 2026-11-18
+Version: v1.2
+Last Updated: 2026-12-02
 
 ---
 
@@ -191,7 +191,8 @@ Responsible for:
 - Tool evaluation
 - Architecture decisions
 - Documentation
-- Component organization of each AI platform (documentation only; no platform setup)
+- Component organization of each AI platform
+- Setup automation of the target platforms and adopted components (ADR-007; not implemented yet, T-125)
 
 ---
 
@@ -201,7 +202,9 @@ Responsible for:
 
 Not created yet (confirmed on 2026-11-13).
 
-Responsible for:
+Its new purpose has not been defined yet.
+
+Original responsibilities, moved to this repository on 2026-12-02 (ADR-007):
 
 - OpenCode configuration
 - Claude Code configuration
@@ -285,7 +288,7 @@ The objective is to build a high-quality AI ecosystem that:
 - Works across the five target platforms, with OpenCode as the current primary platform.
 - Is modular.
 - Is reproducible.
-- Can be automatically installed through a bootstrap process (implemented in `ai-workspace`, not in this repository).
+- Can be automatically installed through a bootstrap process (implemented in this repository; ADR-007, T-125).
 - Maximizes productivity while minimizing maintenance.
 
 ---
@@ -314,6 +317,6 @@ A smaller, well-integrated ecosystem is preferred over a large collection of ove
 
 This document should be updated before every new research cycle.
 
-The installed components listed above were last verified on 2026-07-02. Version v1.1 only updates platform priorities and repository responsibilities.
+The installed components listed above were last verified on 2026-07-02. Versions v1.1 and v1.2 only update platform priorities and repository responsibilities.
 
 Its purpose is to inform the AI about the current workstation state so recommendations are personalized and avoid unnecessary duplication.
