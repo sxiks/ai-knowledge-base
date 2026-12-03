@@ -12,7 +12,7 @@ This repository provides the knowledge, the decisions and the setup automation t
 
 ---
 
-Version: v1.2
+Version: v1.3
 Last Updated: 2026-12-02
 
 ---
@@ -50,6 +50,7 @@ The ecosystem should support:
 - Specification Driven Development
 - Automation
 - Knowledge management
+- Development across the ten domains listed in `research-goals.md` (ADR-009): backend, UI/UX design, frontend, cybersecurity, AI engineering, machine learning, data analysis, data engineering, DevOps and infrastructure, and mobile
 
 ---
 
