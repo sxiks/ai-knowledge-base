@@ -8,8 +8,8 @@ Recommendations should avoid unnecessary duplication and should integrate natura
 
 ---
 
-Version: v1.2
-Last Updated: 2026-12-02
+Version: v1.3
+Last Updated: 2026-12-03
 
 ---
 
@@ -78,7 +78,7 @@ Current interests
 
 ## Current Primary Platform
 
-- OpenCode
+- OpenCode — target version OpenCode 2 from 2026-12-03 (ADR-012). The installed version on pc1 and pc2 is not recorded; the migration is tracked in T-127.
 
 ## Target Platforms
 
@@ -99,7 +99,7 @@ All five platforms are compatibility targets with the same priority. Any of them
 | MCP | Status | Notes |
 |------|--------|-------|
 | Context7 | Installed | Documentation and library context |
-| Engran | Installed | Custom MCP |
+| Engran | Installed | Custom MCP. Matches Engram (`Gentleman-Programming/engram`, persistent memory); product to be confirmed (ADR-012) |
 | GitHub | Installed | GitHub integration |
 | Playwright | Installed | Browser automation |
 | Sequential Thinking | Installed | Structured reasoning |
@@ -109,10 +109,10 @@ All five platforms are compatibility targets with the same priority. Any of them
 
 ## Installed Plugins
 
-| Plugin | Status |
-|---------|--------|
-| Engran | Installed |
-| OpenCode Agent Skills | Installed |
+| Plugin | Status | Notes |
+|---------|--------|-------|
+| Engran | Installed | Engram OpenCode plugin; the same `engram.ts` supports OpenCode 1.18.29 or later and OpenCode 2 (ADR-012) |
+| OpenCode Agent Skills | Installed | Not needed on OpenCode 2 (native skills; its OpenCode 1 code does not load); removed during the migration (ADR-012) |
 
 ---
 
@@ -148,6 +148,8 @@ This area is one of the main objectives of the research.
 ## Installed LSPs
 
 Managed by the operating system and development environment.
+
+OpenCode 2 does not run language servers (ADR-012); agents use the project's lint, type check and test commands instead.
 
 No AI-specific LSP ecosystem has been defined yet.
 
@@ -285,7 +287,7 @@ The objective is **not** to discover every available tool.
 
 The objective is to build a high-quality AI ecosystem that:
 
-- Works across the five target platforms, with OpenCode as the current primary platform.
+- Works across the five target platforms, with OpenCode (OpenCode 2, ADR-012) as the current primary platform.
 - Is modular.
 - Is reproducible.
 - Can be automatically installed through a bootstrap process (implemented in this repository; ADR-007, T-125).
@@ -317,6 +319,6 @@ A smaller, well-integrated ecosystem is preferred over a large collection of ove
 
 This document should be updated before every new research cycle.
 
-The installed components listed above were last verified on 2026-07-02. Versions v1.1 and v1.2 only update platform priorities and repository responsibilities.
+The installed components listed above were last verified on 2026-07-02. Versions v1.1 and v1.2 only update platform priorities and repository responsibilities; v1.3 records the OpenCode 2 target and the plugin notes of ADR-012.
 
 Its purpose is to inform the AI about the current workstation state so recommendations are personalized and avoid unnecessary duplication.
